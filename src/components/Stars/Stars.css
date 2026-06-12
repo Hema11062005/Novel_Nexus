@@ -1,0 +1,13 @@
+.stars {
+  display: flex;
+
+  align-items: center;
+
+  gap: 5px;
+
+  font-size: 22px;
+
+  color: #fbbf24;
+
+  margin: 15px 0;
+}
